@@ -1,0 +1,1 @@
+{"appId":"com.kobokeep.app","productName":"Kobokeep","files":["dist/**","electron/**","package.json"],"directories":{"output":"release"},"win":{"target":["nsis","msi"]},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true}}
